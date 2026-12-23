@@ -18,6 +18,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "approx"
+version = "0.7.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "28ac12ddbd5e72509982e9f80db596a54bbf212bf464cfffd33a91c19f210c49"
+
+[[package]]
 name = "autocfg"
 version = "1.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -227,7 +233,7 @@ version = "0.17.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "520080814a7a6b4a6e9070823bb24b4531daac8c4627e08ba5de8c5ef2f2752d"
 dependencies = [
- "approx",
+ "approx 0.5.1",
  "matrixmultiply",
  "num-complex",
  "num-integer",
@@ -256,7 +262,7 @@ dependencies = [
 name = "neuroformats"
 version = "0.5.0"
 dependencies = [
- "approx",
+ "approx 0.7.2",
  "base64",
  "byteordered",
  "colorgrad",
